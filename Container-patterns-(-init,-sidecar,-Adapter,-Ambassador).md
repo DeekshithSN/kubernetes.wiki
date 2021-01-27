@@ -50,3 +50,30 @@ separate you can limit the attack surface of your app container image
 - Common examples of sidecar containers are log shippers, log watchers, monitoring agents among others.
 Having a separate container for auxiliary tasks gives you access to health checks, automatic restart and other functionality offered by Kubernetes for containers.
 - When following the Sidecar Pattern, you should consider making a small sidecar container that does not consume many resources. If you find that the sidecar container logic is getting more complex and/or becoming more tightly coupled with the main application container, it may better be integrated with the main application’s code instead. Remember, the strong point of a sidecar container lies in its ability to be small and pluggable.
+
+![sidecar](https://user-images.githubusercontent.com/29688323/105957719-a1781480-609f-11eb-9355-d0ef077c084b.JPG)
+
+# Adapter
+
+Adapter pattern is yet another form of single-node, multiple containers application patterns. It advocates usage of additional containers to present a simplified, homogenized view of an application running within a container. These containers can be called as adapter container. The main container communicates with the adapter container through localhost or a shared local volume. This is unlike ambassador container which simply the access to external servers.
+
+A concrete example of the adapter pattern is adapters that ensure all containers in a system have the same monitoring interface. The following diagram represents usage of adapter container for monitoring:
+
+![adaptor](https://user-images.githubusercontent.com/29688323/105957712-a046e780-609f-11eb-9579-ab0013499628.JPG)
+
+
+# Ambassador/Proxy Pattern (Ambassador Container)
+
+Ambassador pattern is another form of single-node, multiple containers application patterns. This pattern advocates usage of additional containers as proxies to the external group/cluster of servers. The primary goal is to simplify the access of external servers using the ambassador container. This container can be grouped as a logical atomic unit such that the application container can invoke this ambassador/proxy container which can, then, invoke the cluster of servers. The following is primary advantage of using ambassador container:
+
+Let ambassador container takes care of connecting to cluster of servers; Application container connects the ambassador container using “localhost” paradigm.
+Above enables using standalone server (and not cluster of servers) in the development environment. Application container opens the connection to the server on “localhost” and find the proxy without any service discovery.
+The following are some of the examples:
+
+Ambassador container acting as a proxy to Memcached servers; Following diagram represents the same:
+Ambassador (memcached) container
+
+![ambasider](https://user-images.githubusercontent.com/29688323/105957720-a2a94180-609f-11eb-9fa2-a627aebb40cf.JPG)
+
+
+Ambassador container acting as a proxy to redis cluster of servers; Ambassador container becomes responsible for splitting reads and writes and sending them on to the appropriate servers.Following diagram represents the same:
