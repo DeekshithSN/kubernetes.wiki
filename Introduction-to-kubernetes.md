@@ -50,3 +50,19 @@ Kubernetes:
 ## Kubernetes Components
 
 ![archi](https://user-images.githubusercontent.com/29688323/106086764-cbd1dc80-6148-11eb-862e-1e571b29a49d.JPG)
+
+
+## Kube-apiserver
+
+
+The API server is a component of the Kubernetes control plane that exposes the Kubernetes API. The API server is the front end for the Kubernetes control plane.
+
+The main implementation of a Kubernetes API server is https://kubernetes.io/docs/reference/command-line-tools-reference/kube-apiserver/. kube-apiserver is designed to scale horizontally—that is, it scales by deploying more instances. You can run several instances of kube-apiserver and balance traffic between those instances.
+
+## etcd
+
+Consistent and highly-available key value store used as Kubernetes' backing store for all cluster data.
+
+If your Kubernetes cluster uses etcd as its backing store, make sure you have a back up plan for those data.
+
+You can find in-depth information about etcd in the official https://etcd.io/docs/.
