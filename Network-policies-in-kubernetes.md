@@ -34,4 +34,17 @@ For a network flow between two pods to be allowed, both the egress policy on the
 **ingress**: Each NetworkPolicy may include a list of allowed ingress rules. Each rule allows traffic which matches both the from and ports sections. The example policy contains a single rule, which matches traffic on a single port, from one of three sources, the first specified via an ipBlock, the second via a namespaceSelector and the third via a podSelector.
 
 **egress**: Each NetworkPolicy may include a list of allowed egress rules. Each rule allows traffic which matches both the to and ports sections. The example policy contains a single rule, which matches traffic on a single port to any destination in 10.0.0.0/24.
+
+
+Behavior of to and from selectors
+-----------------------------------
+There are four kinds of selectors that can be specified in an ingress from section or egress to section:
+
+**podSelector:** This selects particular Pods in the same namespace as the NetworkPolicy which should be allowed as ingress sources or egress destinations.
+
+**namespaceSelector:** This selects particular namespaces for which all Pods should be allowed as ingress sources or egress destinations.
+
+**namespaceSelector and podSelector**: A single to/from entry that specifies both namespaceSelector and podSelector selects particular Pods within particular namespaces.
+
+**ipBlock:** This selects particular IP CIDR ranges to allow as ingress sources or egress destinations. These should be cluster-external IPs, since Pod IPs are ephemeral and unpredictable.
  
