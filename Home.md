@@ -10,7 +10,7 @@ For video tutorials refer https://www.youtube.com/playlist?list=PLLYW3zEOaqlLrc4
 * [Pod, replica set, Deployment](https://github.com/DeekshithSN/kubernetes/wiki/Kubernetes-for-beginners)
 * pod life cycle
 * Deployment strategy
-* liveness and readiness probe
+* [liveness and readiness probe](https://github.com/DeekshithSN/kubernetes/wiki/Liveness,-Readiness-and-Startup-Probes)
 * services
 * secrets
 * configmaps
