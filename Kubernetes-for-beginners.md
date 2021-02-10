@@ -1,6 +1,10 @@
 
 # kubernetes 
 
+
+![basic_objects](https://user-images.githubusercontent.com/29688323/107465586-a1d8db00-6b88-11eb-9e05-7829b98cd60a.JPG)
+
+
 ## Pod
    ### pod is a object which encapsulates or groups one or more containers (such as Docker containers), with shared storage/network, and a specification for how to run the containers.
    
