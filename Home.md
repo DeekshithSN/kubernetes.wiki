@@ -17,8 +17,8 @@ For video tutorials refer https://www.youtube.com/playlist?list=PLLYW3zEOaqlLrc4
 
 
 * pod life cycle
-* [Deployment strategy](https://github.com/DeekshithSN/kubernetes/wiki/Types-of-Deployment-strategies)
-    
+* [Deployment strategy](https://github.com/DeekshithSN/kubernetes/wiki/Types-of-Deployment-strategies) [<img align="middle" alt="YouTube" width="22px" src="https://cdn.jsdelivr.net/npm/simple-icons@v3/icons/youtube.svg" />][dep_startegy]
+
     1. Rolling update
 
     2. Recreate
@@ -68,3 +68,7 @@ For video tutorials refer https://www.youtube.com/playlist?list=PLLYW3zEOaqlLrc4
 * pod security policies
 * [pod disruption budgets](https://github.com/DeekshithSN/kubernetes/wiki/Pod-Disruption-Budget)
 * Ingress
+
+
+
+[dep_startegy]: https://youtu.be/efiMiaFjtn8
