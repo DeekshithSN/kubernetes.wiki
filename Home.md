@@ -27,7 +27,7 @@ For video tutorials refer https://www.youtube.com/playlist?list=PLLYW3zEOaqlLrc4
 
     4. canary 
 
-* [liveness and readiness probe](https://github.com/DeekshithSN/kubernetes/wiki/Liveness,-Readiness-and-Startup-Probes)
+* [liveness and readiness probe](https://github.com/DeekshithSN/kubernetes/wiki/Liveness,-Readiness-and-Startup-Probes) [<img align="middle" alt="YouTube" width="22px" src="https://cdn.jsdelivr.net/npm/simple-icons@v3/icons/youtube.svg" />][live_redi]
 * services
     
     1. clusterIP
@@ -40,7 +40,19 @@ For video tutorials refer https://www.youtube.com/playlist?list=PLLYW3zEOaqlLrc4
 
 * secrets
 * configmaps
-* [init, sidecar, Adapter, Ambassador](https://github.com/DeekshithSN/kubernetes/wiki/Container-patterns-(-init,-sidecar,-Adapter,-Ambassador))
+
+    1. subpath [<img align="middle" alt="YouTube" width="22px" src="https://cdn.jsdelivr.net/npm/simple-icons@v3/icons/youtube.svg" />][subpath]
+
+* [container patterns ](https://github.com/DeekshithSN/kubernetes/wiki/Container-patterns-(-init,-sidecar,-Adapter,-Ambassador))
+    
+    1. Init  [<img align="middle" alt="YouTube" width="22px" src="https://cdn.jsdelivr.net/npm/simple-icons@v3/icons/youtube.svg" />][init_side]
+
+    2. Side-car   [<img align="middle" alt="YouTube" width="22px" src="https://cdn.jsdelivr.net/npm/simple-icons@v3/icons/youtube.svg" />][init_side]
+
+    3. adapter [<img align="middle" alt="YouTube" width="22px" src="https://cdn.jsdelivr.net/npm/simple-icons@v3/icons/youtube.svg" />][adapter]
+
+    4. ambassador 
+
 * [Affinity](https://github.com/DeekshithSN/kubernetes/wiki/Node-Selector,-Node-Affinity,-Pod-Affinity-and-Anti-pod-Affinity)
     
     1. Node selector
@@ -51,7 +63,7 @@ For video tutorials refer https://www.youtube.com/playlist?list=PLLYW3zEOaqlLrc4
 
     4. Anti-pod Affinity
 
-* Taints and tolerations
+* Taints and tolerations  [<img align="middle" alt="YouTube" width="22px" src="https://cdn.jsdelivr.net/npm/simple-icons@v3/icons/youtube.svg" />][taint_tol]
 * Namespaces and resource quota
 * Scaling mechanism 
 
@@ -59,16 +71,24 @@ For video tutorials refer https://www.youtube.com/playlist?list=PLLYW3zEOaqlLrc4
 
     2. VPA
 
-* [Network policies](https://github.com/DeekshithSN/kubernetes/wiki/Network-policies-in-kubernetes)
+* [Network policies](https://github.com/DeekshithSN/kubernetes/wiki/Network-policies-in-kubernetes) [<img align="middle" alt="YouTube" width="22px" src="https://cdn.jsdelivr.net/npm/simple-icons@v3/icons/youtube.svg" />][network_policy]
 * [Daemonsets](https://github.com/DeekshithSN/kubernetes/wiki/DaemonSet-in-kuberenetes)
 * Statefulsets
 * Volumes ( static and dynamic provisioning)
 * Service account and RABC concepts
 * job and cronjob
-* pod security policies
-* [pod disruption budgets](https://github.com/DeekshithSN/kubernetes/wiki/Pod-Disruption-Budget)
+* pod security policies 
+* [pod disruption budgets](https://github.com/DeekshithSN/kubernetes/wiki/Pod-Disruption-Budget) [<img align="middle" alt="YouTube" width="22px" src="https://cdn.jsdelivr.net/npm/simple-icons@v3/icons/youtube.svg" />][pdb]
 * Ingress
-
+* Best practices [<img align="middle" alt="YouTube" width="22px" src="https://cdn.jsdelivr.net/npm/simple-icons@v3/icons/youtube.svg" />][bp]
 
 
 [dep_startegy]: https://youtu.be/efiMiaFjtn8
+[network_policy]: https://youtu.be/0FijKLlOcEE
+[pdb]: https://youtu.be/vqDDwPpe2Po
+[live_redi]: https://youtu.be/IiLOioSGWlg
+[init_side]: https://youtu.be/njRtjQwuAMo
+[subpath]: https://youtu.be/_K5jxeW2OnM
+[adapter]: https://youtu.be/Jjl7dguvQlU
+[bp]: https://youtu.be/OiOjZjtXsnY
+[taint_tol]: https://youtu.be/IB8FRhJnO3Q
