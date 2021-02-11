@@ -59,15 +59,15 @@ For video tutorials refer https://www.youtube.com/playlist?list=PLLYW3zEOaqlLrc4
 
     2. Node affinity
 
-    3. Pod affinity 
+    3. Pod affinity  [<img align="middle" alt="YouTube" width="22px" src="https://cdn.jsdelivr.net/npm/simple-icons@v3/icons/youtube.svg" />][poda]
 
-    4. Anti-pod Affinity
+    4. Anti-pod Affinity  [<img align="middle" alt="YouTube" width="22px" src="https://cdn.jsdelivr.net/npm/simple-icons@v3/icons/youtube.svg" />][poda]
 
 * Taints and tolerations  [<img align="middle" alt="YouTube" width="22px" src="https://cdn.jsdelivr.net/npm/simple-icons@v3/icons/youtube.svg" />][taint_tol]
 * Namespaces and resource quota
 * Scaling mechanism 
 
-    1. HPA
+    1. HPA [<img align="middle" alt="YouTube" width="22px" src="https://cdn.jsdelivr.net/npm/simple-icons@v3/icons/youtube.svg" />][hpa]
 
     2. VPA
 
@@ -92,3 +92,5 @@ For video tutorials refer https://www.youtube.com/playlist?list=PLLYW3zEOaqlLrc4
 [adapter]: https://youtu.be/Jjl7dguvQlU
 [bp]: https://youtu.be/OiOjZjtXsnY
 [taint_tol]: https://youtu.be/IB8FRhJnO3Q
+[poda]: https://youtu.be/0OXX14DUMcI
+[hpa]: https://youtu.be/4M5GsYsKLe0
