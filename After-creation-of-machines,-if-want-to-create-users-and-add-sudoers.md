@@ -13,3 +13,5 @@ user_name    ALL=(ALL:ALL) ALL
 PasswordAuthentication yes
 
 ```
+
+- systemctl restart sshd
