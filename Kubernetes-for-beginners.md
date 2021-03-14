@@ -147,3 +147,25 @@ basic structure Deployment
                  - containerPort: 80
 
 
+when you create replica set , it automatically creates pods 
+ 
+ - to list deployment
+      
+         kubectl get deploy or kubectl get deployment
+ 
+ - to list deployment in other name space 
+    
+         kubectl get deploy --namespace=dev ( assuming namespace is dev ) 
+        
+ - to delete deployment 
+   
+         kubectl delete deploy deployment_name
+         
+ - lets say deployment has been created via kubectl run command , you want to see configuration file of it 
+ 
+         kubectl get deploy deployment -o yaml > deploy_sample.yaml
+         
+ - lets say you want to edit deployment
+ 
+         kubectl edit deploy deployment_name ( it opens vi editor and do the changes , save it back it automatically applies it back )
+        
