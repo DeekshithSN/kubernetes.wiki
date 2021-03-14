@@ -169,3 +169,4 @@ when you create replica set , it automatically creates pods
  
          kubectl edit deploy deployment_name ( it opens vi editor and do the changes , save it back it automatically applies it back )
         
+ - lets 
