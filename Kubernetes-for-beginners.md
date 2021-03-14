@@ -169,4 +169,17 @@ when you create replica set , it automatically creates pods
  
          kubectl edit deploy deployment_name ( it opens vi editor and do the changes , save it back it automatically applies it back )
         
- - lets 
+ - lets say you want to check status of new deployment then use below command 
+
+        kubectl rollout status deployment_name
+
+ - lets say you want to see history of deployment then use below command
+
+        kubectl rollout history deployment deployment_name 
+
+ - if you want play with undo option use below commands 
+        
+        kubectl --record deployment.apps/deployment_name set image deployment.v1.apps/deployemnt_name conatiner_name=deekshithsn/ui
+        kubectl --record deployment.apps/deployment_name set image deployment.v1.apps/deployemnt_name conatiner_name=nginx
+        kubectl rollout undo deployment deployment_name 
+        kubectl rollout undo deployment deployment_name --to-revision=1
