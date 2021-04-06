@@ -16,7 +16,7 @@ For video tutorials refer https://www.youtube.com/playlist?list=PLLYW3zEOaqlLrc4
     3. deployment
 
 
-* pod life cycle
+* [pod life cycle](https://github.com/DeekshithSN/kubernetes/wiki/pod-life-cycle)
 * [Deployment strategy](https://github.com/DeekshithSN/kubernetes/wiki/Types-of-Deployment-strategies) [<img align="middle" alt="YouTube" width="22px" src="https://cdn.jsdelivr.net/npm/simple-icons@v3/icons/youtube.svg" />][dep_startegy]
 
     1. Rolling update
