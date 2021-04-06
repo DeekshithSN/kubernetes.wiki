@@ -32,6 +32,7 @@ Failed |	All containers in the Pod have terminated, and at least one container h
 Unknown	| For some reason the state of the Pod could not be obtained. This phase typically occurs due to an error in communicating with the node where the Pod should be running.
 
 **Container states**
+
 As well as the phase of the Pod overall, Kubernetes tracks the state of each container inside a Pod. You can use container lifecycle hooks to trigger events to run at certain points in a container's lifecycle.
 
 Once the scheduler assigns a Pod to a Node, the kubelet starts creating containers for that Pod using a container runtime. There are three possible container states: `Waiting`, `Running`, and `Terminated`.
@@ -52,6 +53,9 @@ A container in the Terminated state began execution and then either ran to compl
 If a container has a preStop hook configured, that runs before the container enters the Terminated state.
 
 **Container restart policy**
+
 The spec of a Pod has a restartPolicy field with possible values `Always`, `OnFailure`, and `Never`. The default value is Always.
 
-The restartPolicy applies to all containers in the Pod. restartPolicy only refers to restarts of the containers by the kubelet on the same node. After containers in a Pod exit, the kubelet restarts them with an exponential back-off delay (10s, 20s, 40s, …), that is capped at five minutes. Once a container has executed for 10 minutes without any problems, the kubelet resets the restart backoff timer for that container 
+The restartPolicy applies to all containers in the Pod. restartPolicy only refers to restarts of the containers by the kubelet on the same node. After containers in a Pod exit, the kubelet restarts them with an exponential back-off delay (10s, 20s, 40s, …), that is capped at five minutes. Once a container has executed for 10 minutes without any problems, the kubelet resets the restart backoff timer for that container.
+
+Pod status can also be decided by probes like liveness, startup or readiness probes 
