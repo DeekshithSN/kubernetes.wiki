@@ -28,7 +28,7 @@ For video tutorials refer https://www.youtube.com/playlist?list=PLLYW3zEOaqlLrc4
     4. canary 
 
 * [liveness and readiness probe](https://github.com/DeekshithSN/kubernetes/wiki/Liveness,-Readiness-and-Startup-Probes) [<img align="middle" alt="YouTube" width="22px" src="https://cdn.jsdelivr.net/npm/simple-icons@v3/icons/youtube.svg" />][live_redi]
-* services
+* [services](https://github.com/DeekshithSN/kubernetes/wiki/Services)
     
     1. clusterIP
 
