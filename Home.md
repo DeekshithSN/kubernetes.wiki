@@ -17,6 +17,16 @@ For video tutorials refer https://www.youtube.com/playlist?list=PLLYW3zEOaqlLrc4
 
 
 * [pod life cycle](https://github.com/DeekshithSN/kubernetes/wiki/pod-life-cycle)
+* [services](https://github.com/DeekshithSN/kubernetes/wiki/Services)
+    
+    1. clusterIP
+
+    2. nodePort
+
+    3. loadBalancer  
+
+    4. Headless
+
 * [Deployment strategy](https://github.com/DeekshithSN/kubernetes/wiki/Types-of-Deployment-strategies) [<img align="middle" alt="YouTube" width="22px" src="https://cdn.jsdelivr.net/npm/simple-icons@v3/icons/youtube.svg" />][dep_startegy]
 
     1. Rolling update
@@ -28,15 +38,6 @@ For video tutorials refer https://www.youtube.com/playlist?list=PLLYW3zEOaqlLrc4
     4. canary 
 
 * [liveness and readiness probe](https://github.com/DeekshithSN/kubernetes/wiki/Liveness,-Readiness-and-Startup-Probes) [<img align="middle" alt="YouTube" width="22px" src="https://cdn.jsdelivr.net/npm/simple-icons@v3/icons/youtube.svg" />][live_redi]
-* [services](https://github.com/DeekshithSN/kubernetes/wiki/Services)
-    
-    1. clusterIP
-
-    2. nodePort
-
-    3. loadBalancer  
-
-    4. Headless
 
 * secrets
 * configmaps
