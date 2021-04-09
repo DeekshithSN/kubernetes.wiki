@@ -38,11 +38,11 @@ For video tutorials refer https://www.youtube.com/playlist?list=PLLYW3zEOaqlLrc4
     4. canary 
 
 * [liveness and readiness probe](https://github.com/DeekshithSN/kubernetes/wiki/Liveness,-Readiness-and-Startup-Probes) [<img align="middle" alt="YouTube" width="22px" src="https://cdn.jsdelivr.net/npm/simple-icons@v3/icons/youtube.svg" />][live_redi]
-
-* secrets
-* configmaps
+* [configmaps](https://github.com/DeekshithSN/kubernetes/wiki/configmaps)
 
     1. subpath [<img align="middle" alt="YouTube" width="22px" src="https://cdn.jsdelivr.net/npm/simple-icons@v3/icons/youtube.svg" />][subpath]
+
+* [secrets](https://github.com/DeekshithSN/kubernetes/wiki/secrets)
 
 * [container patterns ](https://github.com/DeekshithSN/kubernetes/wiki/Container-patterns-(-init,-sidecar,-Adapter,-Ambassador))
     
