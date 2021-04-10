@@ -64,7 +64,7 @@ For video tutorials refer https://www.youtube.com/playlist?list=PLLYW3zEOaqlLrc4
 
     4. Anti-pod Affinity  [<img align="middle" alt="YouTube" width="22px" src="https://cdn.jsdelivr.net/npm/simple-icons@v3/icons/youtube.svg" />][poda]
 
-* Taints and tolerations  [<img align="middle" alt="YouTube" width="22px" src="https://cdn.jsdelivr.net/npm/simple-icons@v3/icons/youtube.svg" />][taint_tol]
+* [Taints and tolerations](https://github.com/DeekshithSN/kubernetes/wiki/Taints-and-Tolerations)  [<img align="middle" alt="YouTube" width="22px" src="https://cdn.jsdelivr.net/npm/simple-icons@v3/icons/youtube.svg" />][taint_tol]
 * Namespaces and resource quota
 * Scaling mechanism 
 
