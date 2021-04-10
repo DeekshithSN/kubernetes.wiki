@@ -39,3 +39,6 @@ to delete namespace
 ```
 kubectl delete ns namespace_name
 ```
+
+# Resource quota 
+
