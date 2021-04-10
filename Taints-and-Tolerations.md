@@ -68,6 +68,17 @@ You can put multiple taints on the same node and multiple tolerations on the sam
 - if there is no un-ignored taint with effect NoSchedule but there is at least one un-ignored taint with effect **PreferNoSchedule** then Kubernetes will try to not schedule the pod onto the node
 - if there is at least one un-ignored taint with effect **NoExecute** then the pod will be evicted from the node (if it is already running on the node), and will not be scheduled onto the node (if it is not yet running on the node).
 
+The node controller automatically taints a Node when certain conditions are true. The following taints are built in:
+
+- `node.kubernetes.io/not-ready:` Node is not ready. This corresponds to the NodeCondition Ready being "False".
+- `node.kubernetes.io/unreachable:` Node is unreachable from the node controller. This corresponds to the NodeCondition Ready being "Unknown".
+- `node.kubernetes.io/out-of-disk:` Node becomes out of disk.
+- `node.kubernetes.io/memory-pressure:` Node has memory pressure.
+- `node.kubernetes.io/disk-pressure:` Node has disk pressure.
+- `node.kubernetes.io/network-unavailable:` Node's network is unavailable.
+- `node.kubernetes.io/unschedulable:` Node is unschedulable.
+- `node.cloudprovider.kubernetes.io/uninitialized:` When the kubelet is started with "external" cloud provider, this taint is set on a node to mark it as unusable. After a controller from the cloud-controller-manager initializes this node, the kubelet removes this taint.
+
 
 To get list of taints use below command 
 
