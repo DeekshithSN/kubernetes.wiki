@@ -1,6 +1,6 @@
 
 
-For video tutorials refer https://www.youtube.com/playlist?list=PLLYW3zEOaqlLrc4VGtUuInis1N30e3PIm
+For video tutorials click [here](https://www.youtube.com/playlist?list=PLLYW3zEOaqlLrc4VGtUuInis1N30e3PIm)
 
 
 **Kubernetes**
