@@ -33,3 +33,9 @@ kubectl config set-context --current --namespace=<insert-namespace-name-here>
 # Validate it
 kubectl config view --minify | grep namespace:
 ```
+
+to delete namespace 
+
+```
+kubectl delete ns namespace_name
+```
