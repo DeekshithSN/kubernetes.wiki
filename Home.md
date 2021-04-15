@@ -74,7 +74,7 @@ For video tutorials click [here](https://www.youtube.com/playlist?list=PLLYW3zEO
 
 * [Network policies](https://github.com/DeekshithSN/kubernetes/wiki/Network-policies-in-kubernetes) [<img align="middle" alt="YouTube" width="22px" src="https://cdn.jsdelivr.net/npm/simple-icons@v3/icons/youtube.svg" />][network_policy]
 * [Daemonsets](https://github.com/DeekshithSN/kubernetes/wiki/DaemonSet-in-kuberenetes)
-* Statefulsets
+* [Statefulsets](https://github.com/DeekshithSN/kubernetes/wiki/StatefulSets)
 * Volumes ( static and dynamic provisioning)
 * Service account and RABC concepts
 * job and cronjob
