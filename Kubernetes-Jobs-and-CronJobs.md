@@ -2,6 +2,23 @@
 
 A Job creates one or more Pods and will continue to retry execution of the Pods until a specified number of them successfully terminate. As pods successfully complete, the Job tracks the successful completions. When a specified number of successful completions is reached, the task (ie, Job) is complete. Deleting a Job will clean up the Pods it created. Suspending a Job will delete its active Pods until the Job is resumed again.
 
+```
+apiVersion: batch/v1          ## The version of the Kubernetes API
+kind: Job                     ## The type of object for jobs
+metadata:
+ name: job-test
+spec:                        ## What state you desire for the object
+ template:
+   metadata:
+     name: job-test
+   spec:
+     containers:
+     - name: job
+       image: busybox                  ##  Image used
+       command: ["echo", "job-test"]   ##  Command used to create logs for verification later
+     restartPolicy: OnFailure          ##  Restart Policy in case container failed
+```
+
 ## CronJob
 
 One CronJob object is like one line of a crontab (cron table) file. It runs a job periodically on a given schedule, written in Cron format.
