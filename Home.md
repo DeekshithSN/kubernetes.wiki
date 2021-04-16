@@ -78,7 +78,7 @@ For video tutorials click [here](https://www.youtube.com/playlist?list=PLLYW3zEO
 * [Volumes ( static and dynamic provisioning)](https://github.com/DeekshithSN/kubernetes/wiki/Volumes)
 * [Service account and RABC concepts](https://github.com/DeekshithSN/kubernetes/wiki/Service-account-and-RABC-concepts)
 * [job and cronjob](https://github.com/DeekshithSN/kubernetes/wiki/Kubernetes-Jobs-and-CronJobs)
-* pod security policies 
+* pod security policies ( will be removed in 1.25 version and deprecated in 1.21 )
 * [pod disruption budgets](https://github.com/DeekshithSN/kubernetes/wiki/Pod-Disruption-Budget) [<img align="middle" alt="YouTube" width="22px" src="https://cdn.jsdelivr.net/npm/simple-icons@v3/icons/youtube.svg" />][pdb]
 * Ingress
 * Best practices [<img align="middle" alt="YouTube" width="22px" src="https://cdn.jsdelivr.net/npm/simple-icons@v3/icons/youtube.svg" />][bp]
