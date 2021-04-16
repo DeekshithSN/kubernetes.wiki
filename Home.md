@@ -66,7 +66,7 @@ For video tutorials click [here](https://www.youtube.com/playlist?list=PLLYW3zEO
 
 * [Taints and tolerations](https://github.com/DeekshithSN/kubernetes/wiki/Taints-and-Tolerations)  [<img align="middle" alt="YouTube" width="22px" src="https://cdn.jsdelivr.net/npm/simple-icons@v3/icons/youtube.svg" />][taint_tol]
 * [Namespaces and resource quota](https://github.com/DeekshithSN/kubernetes/wiki/Namespaces-and-resource-quota)
-* Scaling mechanism 
+* [Scaling mechanism](https://github.com/DeekshithSN/kubernetes/wiki/HPA-and-VPA) 
 
     1. HPA [<img align="middle" alt="YouTube" width="22px" src="https://cdn.jsdelivr.net/npm/simple-icons@v3/icons/youtube.svg" />][hpa]
 
