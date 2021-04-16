@@ -1,0 +1,72 @@
+On-disk files in a container are ephemeral, which presents some problems for non-trivial applications when running in containers. One problem is the loss of files when a container crashes. The kubelet restarts the container but with a clean state. A second problem occurs when sharing files between containers running together in a Pod. The Kubernetes volume abstraction solves both of these problems. Familiarity with Pods is suggested.
+
+There are many types of volumes which are available in kubernetes below are few 
+
+* awsElasticBlockStore
+* azureDisk
+* azureFile
+* cephfs
+* cinder
+* configMap
+* downwardAPI
+* emptyDir
+* fc (fibre channel)
+* flocker (deprecated)
+* gcePersistentDisk
+* gitRepo (deprecated)
+* glusterfs
+* hostPath
+* iscsi
+* local
+* nfs
+* persistentVolumeClaim
+* portworxVolume
+* projected
+* quobyte
+* rbd
+* scaleIO (deprecated)
+* secret
+* storageOS
+* vsphereVolume 
+
+## emptyDir
+
+An emptyDir volume is first created when a Pod is assigned to a node, and exists as long as that Pod is running on that node. As the name says, the emptyDir volume is initially empty. All containers in the Pod can read and write the same files in the emptyDir volume, though that volume can be mounted at the same or different paths in each container. When a Pod is removed from a node for any reason, the data in the emptyDir is deleted permanently.
+
+Some uses for an emptyDir are:
+
+scratch space, such as for a disk-based merge sort
+checkpointing a long computation for recovery from crashes
+holding files that a content-manager container fetches while a webserver container serves the data
+
+## configMap 
+
+A ConfigMap provides a way to inject configuration data into pods. The data stored in a ConfigMap can be referenced in a volume of type configMap and then consumed by containerized applications running in a pod.
+
+When referencing a ConfigMap, you provide the name of the ConfigMap in the volume. You can customize the path to use for a specific entry in the ConfigMap. 
+
+
+## hostPath
+
+A hostPath volume mounts a file or directory from the host node's filesystem into your Pod. This is not something that most Pods will need, but it offers a powerful escape hatch for some applications.
+
+For example, some uses for a hostPath are:
+
+* running a container that needs access to Docker internals; use a hostPath of /var/lib/docker
+* running cAdvisor in a container; use a hostPath of /sys
+* allowing a Pod to specify whether a given hostPath should exist prior to the Pod running, whether it should be created, and what it should exist as
+
+In addition to the required path property, you can optionally specify a type for a hostPath volume.
+
+The supported values for field type are:
+
+Value	| Behavior
+--------|---------
+ NA |Empty string (default) is for backward compatibility, which means that no checks will be performed before mounting the hostPath volume.
+DirectoryOrCreate	|If nothing exists at the given path, an empty directory will be created there as needed with permission set to 0755, having the same group and ownership with Kubelet.
+Directory|	A directory must exist at the given path
+FileOrCreate	|If nothing exists at the given path, an empty file will be created there as needed with permission set to 0644, having the same group and ownership with Kubelet.
+File	| A file must exist at the given path
+Socket	|A UNIX socket must exist at the given path
+CharDevice	|A character device must exist at the given path
+BlockDevice	|A block device must exist at the given path
