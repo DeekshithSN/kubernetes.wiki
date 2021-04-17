@@ -10,3 +10,4 @@ An Ingress may be configured to give Services externally-reachable URLs, load ba
 
 An Ingress does not expose arbitrary ports or protocols. Exposing services other than HTTP and HTTPS to the internet typically uses a service of type Service.Type=NodePort or Service.Type=LoadBalancer.
 
+![ingress1](https://user-images.githubusercontent.com/29688323/115100405-ff5b2080-9f59-11eb-8b29-29aa8b79f75c.JPG)
