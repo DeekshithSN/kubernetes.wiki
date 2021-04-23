@@ -10,16 +10,18 @@
    
    below is the basic structure of pod 
    
-      apiVersion: v1
-      kind: Pod
-      metadata:
-        name: my-first-app
-        labels:
-          type: front-end
-      spec:
-        conatiners:
-          - name: busybox
-            image: busybox
+```
+  apiVersion: v1
+  kind: Pod
+  metadata:
+    name: my-first-app
+    labels:
+      type: front-end
+  spec:
+    containers:
+      - name: nginx
+        image: nginx
+```
    
  - command to list the pods 
  
@@ -64,26 +66,29 @@
    
    basic structure replicaset 
    
-         apiVesrion: apps/v1
+```
+
+         apiVersion: apps/v1
          kind: ReplicaSet
-         metadata: 
+         metadata:
            name: my-rs
-           lables:
+           labels:
              type: front-end
          spec:
            template:
              metadata:
                name: my-pod
-               lables: 
+               labels:
                  type: front-end
-             spec: 
+             spec:
               containers:
                 - name: nginx
-                  image: nginx 
+                  image: nginx
            replicas: 6
            selector:
-             matchLables:
+             matchLabels:
                type: front-end
+```
 
  when you create replica set , it automatically creates pods 
  
@@ -123,7 +128,8 @@
    ### You describe a desired state in a Deployment, and the Deployment Controller changes the actual state to the desired state at a controlled rate. You can define Deployments to create new ReplicaSets, or to remove existing Deployments and adopt all their resources with new Deployments.
 
 basic structure Deployment 
-         
+
+```         
          apiVersion: apps/v1
          kind: Deployment
          metadata:
@@ -137,8 +143,8 @@ basic structure Deployment
                app: nginx
            template:
              metadata:
-             labels:
-               app: nginx
+               labels:
+                 app: nginx
              spec:
                containers:
                - name: nginx
@@ -146,7 +152,7 @@ basic structure Deployment
                  ports:
                  - containerPort: 80
 
-
+```
 when you create replica set , it automatically creates pods 
  
  - to list deployment
