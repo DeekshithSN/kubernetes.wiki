@@ -15,3 +15,5 @@ PasswordAuthentication yes
 ```
 
 - systemctl restart sshd
+
+- gcloud container clusters resize cluster-1 --num-nodes=0 --zone us-central1-a --quiet
