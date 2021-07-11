@@ -1,0 +1,1 @@
+what happens if you execute any creation command in kubernetes - https://faun.pub/what-happens-when-kubectl-run-is-executed-fb5ea9eb42b8
