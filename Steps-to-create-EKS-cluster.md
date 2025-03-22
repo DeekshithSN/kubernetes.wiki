@@ -53,3 +53,16 @@ Navigte EKS cluster --> click on eks cluster --> navigate node groups --> click 
 ```
 
 Will take few minutes to come up
+
+### 6. Connect to EKS cluster
+ 
+1. Create access key and secret key with user which eks cluster is created with.
+2. use ``` aws configure ``` and provide information for all the prompts.
+3. Execute below command which updates kube config file, which to connect k8s cluster 
+
+```
+aws eks update-kubeconfig --region <your_region> --name <your_cluster_name>
+```
+4. Once kubeconfig file updated, execute command ```kubectl get nodes``` which should show all the nodes in the cluster.
+  
+
