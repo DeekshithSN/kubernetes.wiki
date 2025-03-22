@@ -7,6 +7,7 @@ For video tutorials click [here](https://www.youtube.com/playlist?list=PLLYW3zEO
 
 * [Introduction and K8s architecture](https://github.com/DeekshithSN/kubernetes/wiki/Introduction-to-kubernetes)
 * [Installation of k8](https://github.com/DeekshithSN/kubernetes/wiki/Kubeadm-setup-in-ubuntu-machines)
+* [Steps to create EKS cluster](https://github.com/DeekshithSN/kubernetes/wiki/Steps-to-create-EKS-cluster)
 * [Basic objects in kubernetes](https://github.com/DeekshithSN/kubernetes/wiki/Kubernetes-for-beginners)
  
     1. pod
