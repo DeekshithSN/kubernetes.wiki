@@ -82,7 +82,7 @@ For video tutorials click [here](https://www.youtube.com/playlist?list=PLLYW3zEO
 * pod security policies ( will be removed in 1.25 version and deprecated in 1.21 )
 * [pod disruption budgets](https://github.com/DeekshithSN/kubernetes/wiki/Pod-Disruption-Budget) [<img align="middle" alt="YouTube" width="22px" src="https://cdn.jsdelivr.net/npm/simple-icons@v3/icons/youtube.svg" />][pdb]
 * [Ingress](https://github.com/DeekshithSN/kubernetes/wiki/Ingress-in-Kubernetes)
-* Best practices (https://github.com/DeekshithSN/kubernetes/wiki/Best-practices)[<img align="middle" alt="YouTube" width="22px" src="https://cdn.jsdelivr.net/npm/simple-icons@v3/icons/youtube.svg" />][bp]
+* [Best practices](https://github.com/DeekshithSN/kubernetes/wiki/Best-practices) [<img align="middle" alt="YouTube" width="22px" src="https://cdn.jsdelivr.net/npm/simple-icons@v3/icons/youtube.svg" />][bp]
 
 
 [dep_startegy]: https://youtu.be/efiMiaFjtn8
