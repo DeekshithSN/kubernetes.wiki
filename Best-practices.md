@@ -122,5 +122,7 @@ Helps in rolling back and avoiding caching issues.
 Automate testing, building, and deploying.
 
 **✅Use Namespaces to isolate environments (dev, staging, prod).**
+----------
 
 **✅Enable PodDisruptionBudgets (PDBs) to prevent all pods from being evicted during upgrades.**
+----------
